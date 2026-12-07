@@ -194,7 +194,10 @@ pip install numpy pandas matplotlib rasterio geopandas scikit-learn xgboost open
 ## ⚙️ Large Data Handling
 
 Large files are managed using Git LFS:
+
+```bash
 git lfs track "*.tif" "*.las" "*.xlsx"
+```
 
 ## 📌 Notes
 
