@@ -188,7 +188,7 @@ Cross-validation:
 Install dependencies:
 
 ```bash
-pip install numpy pandas matplotlib rasterio geopandas scikit-learn xgboost openpyxl
+pip install numpy pandas matplotlib rasterio geopandas scikit-learn scikit-image xgboost openpyxl
 ```
 
 ## ⚙️ Large Data Handling
