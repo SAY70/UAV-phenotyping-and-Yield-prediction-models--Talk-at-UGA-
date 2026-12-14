@@ -39,6 +39,9 @@ The workflow includes:
 │ ├── Shape clip/
 │ ├── Vegetation_Indices_Output/
 │
+├── 7_16_2020/ also contains:
+│ ├── script/       spectral unmixing pipeline and PLSR notebooks
+│
 ├── Yield Data/
 │ ├── Yield Data_vs_6_10_2020_VIs.xlsx
 │ ├── PLSR_VIP_Ranking.xlsx
